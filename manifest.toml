@@ -5,7 +5,7 @@ name = "Firefly III Importer"
 description.en = "Firefly III Data Importer"
 description.fr = "Importateur de données Firefly III"
 
-version = "2.3.8~ynh1"
+version = "2.3.10~ynh1"
 
 maintainers = []
 
@@ -45,8 +45,8 @@ ram.runtime = "50M"
 
 [resources]
         [resources.sources.main]
-        url = "https://github.com/firefly-iii/data-importer/releases/download/v2.3.8/DataImporter-v2.3.8.zip"
-        sha256 = "d7bb061d2e9231bca0e81303bb1b25596c36f4027eec13a4402be7e1bd595064"
+        url = "https://github.com/firefly-iii/data-importer/releases/download/v2.3.10/DataImporter-v2.3.10.zip"
+        sha256 = "e76d77f07b8841952b22ccc5525ea7fadcdc882f4fb5f3b9a36f810556ed4760"
         in_subdir = false
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset = "^DataImporter-v.*.zip$"
